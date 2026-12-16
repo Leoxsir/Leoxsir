@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="246" viewBox="0 0 880 246" role="img" aria-labelledby="title">
+<title id="title">LEOXSIR / WORKBENCH</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#293949" stroke-width="1"/></pattern><linearGradient id="base" x2="1" y2="1"><stop stop-color="#0c151f"/><stop offset="1" stop-color="#142433"/></linearGradient></defs>
+<rect x="1" y="1" width="878" height="244" rx="18" fill="url(#base)" stroke="#30465a"/>
+<rect x="518" y="20" width="339" height="205" rx="12" fill="url(#grid)"/>
+<g font-family="ui-monospace,Consolas,monospace"><text x="42" y="46" font-size="14" letter-spacing="3" fill="#65d9c3">LEOXSIR / PROJECTS</text><text x="40" y="114" font-size="54" font-weight="700" fill="#eef6fb">Workbench</text><text x="43" y="153" font-size="15" letter-spacing="1.6" fill="#aebdca">DEVICES · NETWORKS · TOOLS</text><circle cx="48" cy="195" r="4" fill="#ffb85c"/><text x="63" y="200" font-size="12" letter-spacing="2.1" fill="#ffca82">OPEN PROJECTS</text></g>
+<g fill="none" stroke-width="2"><path d="M549 166h61l13-19 14 40 15-70 15 49h155" stroke="#65d9c3"/><path d="M637 89h82m-41 0V64m41 25h46" stroke="#6c8c9c"/><path d="M721 89v28h44" stroke="#6c8c9c"/></g>
+<g fill="#142433" stroke="#65d9c3" stroke-width="2"><rect x="625" y="81" width="16" height="16" rx="3"/><rect x="670" y="53" width="16" height="16" rx="3"/><rect x="713" y="81" width="16" height="16" rx="3"/><rect x="761" y="81" width="16" height="16" rx="3"/><rect x="761" y="109" width="16" height="16" rx="3"/></g><circle cx="823" cy="166" r="4" fill="#ffb85c"/>
+</svg>
